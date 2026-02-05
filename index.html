@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ODIN Costume — Tailleur Sur Mesure</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation élégante -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="brand-name"><a href="">ODIN</a> </div>
+                <div class="brand-subtitle"><a href="">Costume</a></div>
+            </div>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="#heritage">Notre Maison</a>
+                <a href="#savoir-faire">Savoir-Faire</a>
+                <a href="#creations">Créations</a>
+                <a href="#atelier">L'Atelier</a>
+                <a href="#contact" class="nav-cta">Rendez-vous</a>
+            </div>
+            
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero avec vidéo -->
+    <section class="hero">
+        <div class="hero-video-bg">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="images/video.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">Bourgoin-Jallieu • Depuis 2009</div>
+                <h1 class="hero-title">
+                    <span class="title-main">L'Art du</span>
+                    <span class="title-highlight">Sur-Mesure</span>
+                </h1>
+                <p class="hero-description">
+                    Chaque costume que nous créons est une œuvre unique, née de l'alliance 
+                    entre tradition artisanale et élégance intemporelle.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn-primary">Prendre rendez-vous</a>
+                    <a href="#heritage" class="btn-secondary">Découvrir notre histoire</a>
+                </div>
+            </div>
+            
+            <div class="hero-stats-overlay">
+                <div class="stat-badge">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Années</div>
+                </div>
+                <div class="stat-badge">
+                    <div class="stat-number">1000+</div>
+                    <div class="stat-label">Créations</div>
+                </div>
+                <div class="stat-badge">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Sur-mesure</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-scroll-hint">
+            <span>Découvrir</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- Heritage -->
+    <section class="heritage" id="heritage">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Notre Maison</span>
+                <h2 class="section-title">Un héritage d'excellence</h2>
+            </div>
+            
+            <div class="heritage-grid">
+                <div class="heritage-text">
+                    <p class="text-lead">
+                        Depuis 2009, ODIN Costume perpétue l'art du costume sur-mesure 
+                        avec passion et excellence.
+                    </p>
+                    <p>
+                        Notre maison incarne l'alliance parfaite entre tradition artisanale 
+                        et innovation. Chaque pièce que nous créons est le fruit d'un savoir-faire 
+                        transmis de génération en génération, sublimé par une approche contemporaine 
+                        de l'élégance masculine.
+                    </p>
+                    <p>
+                        Du choix des tissus les plus nobles à la dernière couture, nous guidons 
+                        nos clients dans la création d'un vestiaire qui leur ressemble, 
+                        où chaque détail compte et chaque finition est irréprochable.
+                    </p>
+                    
+                    <div class="heritage-stats">
+                        <div class="stat-box">
+                            <div class="stat-value">1000+</div>
+                            <div class="stat-label">Costumes créés</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-value">100%</div>
+                            <div class="stat-label">Sur-mesure</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-value">15+</div>
+                            <div class="stat-label">Ans d'expertise</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="heritage-image">
+                    <img src="images/atelier.jpg" alt="Atelier ODIN">
+                    <div class="image-caption">Notre atelier à Bourgoin-Jallieu</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Savoir-Faire -->
+    <section class="savoir-faire" id="savoir-faire">
+        <div class="container-wide">
+            <div class="section-header center">
+                <span class="section-label">Le Processus</span>
+                <h2 class="section-title">Un savoir-faire d'exception</h2>
+                <p class="section-description">
+                    De la première consultation à la livraison finale, chaque étape est pensée 
+                    pour créer le costume qui vous révèle.
+                </p>
+            </div>
+            
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <img src="images/consultation.jpg" alt="Consultation">
+                    <h3 class="step-title">Consultation</h3>
+                    <p class="step-text">
+                        Nous prenons le temps d'écouter vos attentes, de comprendre votre style 
+                        et l'usage que vous ferez de votre costume.
+                    </p>
+                    <ul class="step-features">
+                        <li>Analyse de vos besoins</li>
+                        <li>Conseil personnalisé</li>
+                        <li>Sélection des tissus</li>
+                    </ul>
+                </div>
+                
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <img src="images/mesure.jpg" alt="Prise de mesures">
+                    <h3 class="step-title">Prise de mesures</h3>
+                    <p class="step-text">
+                        Plus de 20 mesures précises pour garantir une coupe parfaitement ajustée 
+                        à votre morphologie unique.
+                    </p>
+                    <ul class="step-features">
+                        <li>Mesures détaillées</li>
+                        <li>Analyse morphologique</li>
+                        <li>Ajustements posturaux</li>
+                    </ul>
+                </div>
+                
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <img src="images/creation.jpg" alt="Création">
+                    <h3 class="step-title">Création</h3>
+                    <p class="step-text">
+                        Nos artisans donnent vie à votre costume avec minutie. 
+                        Chaque couture est réalisée avec le plus grand soin.
+                    </p>
+                    <ul class="step-features">
+                        <li>Couture traditionnelle</li>
+                        <li>Finitions à la main</li>
+                        <li>Contrôle qualité rigoureux</li>
+                    </ul>
+                </div>
+                
+                <div class="step-card">
+                    <div class="step-number">04</div>
+                    <img src="images/homme.jpeg" alt="Essayage">
+                    <h3 class="step-title">Essayage final</h3>
+                    <p class="step-text">
+                        Un ou plusieurs essayages garantissent un résultat parfait. 
+                        Nous ajustons chaque détail jusqu'à votre entière satisfaction.
+                    </p>
+                    <ul class="step-features">
+                        <li>Essayages multiples</li>
+                        <li>Ajustements précis</li>
+                        <li>Perfection garantie</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Créations -->
+    <section class="creations" id="creations">
+        <div class="container-wide">
+            <div class="section-header center">
+                <span class="section-label">Nos Collections</span>
+                <h2 class="section-title">Excellence & Raffinement</h2>
+            </div>
+            
+            <div class="collections-grid">
+                <div class="collection-card featured">
+                    <div class="collection-image">
+                        <img src="images/ceremonie.jpg" alt="Cérémonie">
+                    </div>
+                    <div class="collection-content">
+                        <span class="collection-tag">Cérémonie</span>
+                        <h3 class="collection-title">L'Élégance des Grands Jours</h3>
+                        <p class="collection-description">
+                            Smoking, jaquette, costume trois-pièces. Pour vos moments les plus précieux, 
+                            une élégance absolue et intemporelle.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <img src="images/buisness.jpg" alt="Business">
+                    </div>
+                    <div class="collection-content">
+                        <span class="collection-tag">Business</span>
+                        <h3 class="collection-title">L'Élégance Quotidienne</h3>
+                        <p class="collection-description">
+                            Costumes raffinés pour le bureau et les rendez-vous professionnels.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <img src="images/casual.jpg" alt="Casual">
+                    </div>
+                    <div class="collection-content">
+                        <span class="collection-tag">Casual</span>
+                        <h3 class="collection-title">Le Chic Décontracté</h3>
+                        <p class="collection-description">
+                            Blazers et pantalons pour un style relaxé mais toujours soigné.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <img src="images/costume.jpg" alt="Chemises">
+                    </div>
+                    <div class="collection-content">
+                        <span class="collection-tag">Chemises</span>
+                        <h3 class="collection-title">Sur-Mesure Parfait</h3>
+                        <p class="collection-description">
+                            Tissus premium, coupes personnalisées, finitions impeccables.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <img src="images/accesoire.jpg" alt="Accessoires">
+                    </div>
+                    <div class="collection-content">
+                        <span class="collection-tag">Accessoires</span>
+                        <h3 class="collection-title">Les Détails Qui Comptent</h3>
+                        <p class="collection-description">
+                            Cravates, pochettes, ceintures et boutons de manchette.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- L'Atelier -->
+    <section class="atelier" id="atelier">
+        <div class="container">
+            <div class="atelier-grid">
+                <div class="atelier-info">
+                    <span class="section-label">Notre Adresse</span>
+                    <h2 class="section-title">Nous Rendre Visite</h2>
+                    <p class="atelier-description">
+                        Idéalement situé entre Grenoble, Lyon et Chambéry, 
+                        notre atelier vous accueille dans un cadre élégant.
+                    </p>
+                    
+                    <div class="info-blocks">
+                        <div class="info-block">
+                            <div>
+                                <h4>Adresse</h4>
+                                <p>13 rue de la Liberté<br>38300 Bourgoin-Jallieu</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-block">
+                            <div>
+                                <h4>Horaires</h4>
+                                <p>Lundi : 14h - 19h<br>Mardi - Samedi : 10h - 19h<br>Dimanche : Fermé</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-block">
+                            <div>
+                                <h4>Contact</h4>
+                                <p><a href="tel:0474933470">04 74 93 34 70</a><br>
+                                <a href="mailto:boutique.odin@gmail.com">boutique.odin@gmail.com</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-block">
+                            <div>
+                                <h4>Parking</h4>
+                                <p>Parking Hector Berlioz (150m)<br><small>Gratuit sur présentation</small></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="https://maps.google.com/?q=13+rue+de+la+Liberté+38300+Bourgoin-Jallieu" 
+                       target="_blank" 
+                       class="btn-primary">
+                        Voir sur Google Maps
+                    </a>
+                </div>
+                
+                <div class="atelier-visual">
+                    <img src="images/magazin.jpg" alt="Boutique ODIN">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-label">Prenons Contact</span>
+                    <h2 class="section-title">Commençons Votre Projet</h2>
+                    <p class="contact-text">
+                        Vous avez un projet de costume sur-mesure ? 
+                        Contactez-nous pour prendre rendez-vous.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <strong>Téléphone</strong>
+                            <a href="tel:0474933470">04 74 93 34 70</a>
+                        </div>
+                        <div class="contact-detail">
+                            <strong>Email</strong>
+                            <a href="mailto:boutique.odin@gmail.com">boutique.odin@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label>Nom complet *</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Email *</label>
+                            <input type="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Téléphone</label>
+                            <input type="tel">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Message *</label>
+                        <textarea rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary btn-full">Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="brand-name">ODIN</div>
+                    <div class="brand-subtitle">Costume</div>
+                    <p class="footer-tagline">L'art du sur-mesure depuis 2009</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <a href="#heritage">Notre Maison</a>
+                    <a href="#savoir-faire">Savoir-Faire</a>
+                    <a href="#creations">Créations</a>
+                    <a href="#atelier">L'Atelier</a>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <a href="tel:0474933470">04 74 93 34 70</a>
+                    <a href="mailto:boutique.odin@gmail.com">boutique.odin@gmail.com</a>
+                    <p>13 rue de la Liberté<br>38300 Bourgoin-Jallieu</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Suivez-nous</h4>
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 ODIN Costume. Tous droits réservés.</p>
+                <div class="footer-legal">
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
